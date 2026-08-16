@@ -1,3 +1,0 @@
-messy_folder\test1.jpg|messy_folder\Images\test1.jpg|Images
-messy_folder\test2.pdf|messy_folder\Documents\test2.pdf|Documents
-messy_folder\test3.mp3|messy_folder\Music\test3.mp3|Music

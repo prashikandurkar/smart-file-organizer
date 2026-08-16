@@ -1,1 +1,0 @@
-Sample file: app.js
